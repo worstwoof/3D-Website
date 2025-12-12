@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Nunito:wght@400;700&display=swap');
+
+:root {
+  --background-start: #f4f5f7;
+  --background-end: #e0e5e9;
+  --text-primary: #333;
+  --text-secondary: #555;
+  --accent-color: #ffdab9; /* Peach */
+  --card-background: rgba(255, 255, 255, 0.85);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--background-start), var(--background-end));
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+.font-title {
+    font-family: 'Cormorant Garamond', serif;
+}
