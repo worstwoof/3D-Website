@@ -4,7 +4,7 @@
 >
 > 一个安放你数字记忆的静谧之地。
 
-![Project Banner](link_to_your_banner_image.png) ## 📖 简介 (Introduction)
+## 📖 简介 (Introduction)
 
 **Memory Isles** 是一个基于 Web 的 3D 互动应用，它将原本枯燥的图片和文字记录，转化为一个宁静、治愈的**低多边形（Low-Poly）**虚拟世界。
 
@@ -30,11 +30,7 @@
 * **动态环境**：包含昼夜交替、灯塔指引、折纸风格的鲸鱼巡游（开发中）等环境元素。
 * **自由探索**：你可以视作一名观察者，在这个微缩的群岛世界中自由缩放、旋转视角。
 
-## 🛠️ 技术栈 (Tech Stack)
 
-* **Frontend**: [比如: React / Vue]
-* **3D Engine**: [比如: Three.js / React Three Fiber]
-* **Styling**: [比如: TailwindCSS / Styled-components]
 
 ## 🚀 快速开始 (Getting Started)
 
